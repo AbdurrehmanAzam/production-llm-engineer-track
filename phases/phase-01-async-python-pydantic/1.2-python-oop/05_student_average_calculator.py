@@ -13,7 +13,6 @@ class Student:
 marks = []
 
 for i in range(1, 4):
-
     score = int(input(f"Enter the marks for subject {i} : "))
     marks.append(score)
 

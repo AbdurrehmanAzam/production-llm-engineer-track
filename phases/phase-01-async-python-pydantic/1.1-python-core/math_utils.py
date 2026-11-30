@@ -15,4 +15,3 @@ def check_even_odd(number):
         return "Even"
     else:
         return "Odd"
-

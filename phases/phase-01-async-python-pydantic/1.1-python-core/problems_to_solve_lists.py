@@ -6,7 +6,6 @@ sentence.split()
 L = []
 
 for i in sentence:
-
     L.append(i.capitalize())
 print(" ".join(L))
 # Problem 2

@@ -1,5 +1,5 @@
 int
 a = 1
-int 
+int
 b = 2
-print(a+b)
+print(a + b)

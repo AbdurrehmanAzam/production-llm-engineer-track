@@ -1,5 +1,3 @@
-
-
 class Solution:
     def hasDuplicate(self, nums: list[int]) -> bool:
         visited = set()

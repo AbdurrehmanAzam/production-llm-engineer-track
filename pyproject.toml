@@ -21,6 +21,10 @@ dev = [
 [tool.ruff]
 target-version = "py312"
 line-length = 88
+# Python files only. Ruff 0.16 also lints and formats the code blocks inside
+# Markdown files by default (that would rewrite the roadmap snapshot), and the
+# locked 0.15 release does not; listing the patterns keeps both the same.
+include = ["*.py", "*.pyi", "*.pyw", "*.ipynb", "**/pyproject.toml"]
 
 [tool.ruff.lint]
 # The classic E and F checks plus import sorting, bugbear, pyupgrade, simplify,

@@ -1,9 +1,7 @@
-
 from pydantic import BaseModel, EmailStr, model_validator
 
 
 class Patient(BaseModel):
-
     name: str
     email: EmailStr
     age: int
