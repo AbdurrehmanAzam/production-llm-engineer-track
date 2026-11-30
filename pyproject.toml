@@ -1,7 +1,7 @@
 [project]
 name = "ai-engineering-roadmap"
 version = "0.1.0"
-description = "Add your description here"
+description = "Production LLM Engineer Track: labs, projects and an audit trail for roadmap v2"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -17,3 +17,38 @@ dependencies = [
 dev = [
     "ruff>=0.15.13",
 ]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+# The classic E and F checks plus import sorting, bugbear, pyupgrade, simplify,
+# comprehensions and misc. An explicit list keeps the result the same when ruff
+# changes its default rule set.
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM", "C4", "PIE"]
+
+[tool.ruff.lint.per-file-ignores]
+# Phase 1.1 files demonstrate Python syntax on purpose (unused loop variables,
+# duplicate set items, bare expressions, dict() calls, imports in the middle of
+# a file and so on), so these style rules stay off there.
+"phases/phase-01-async-python-pydantic/1.1-python-core/*.py" = [
+    "B007",
+    "B018",
+    "B033",
+    "C408",
+    "C409",
+    "E402",
+    "F523",
+    "PIE808",
+    "SIM222",
+    "SIM223",
+    "UP018",
+]
+# The matplotlib tutorial code zips lists of equal length.
+"phases/phase-01-async-python-pydantic/1.3-numpy-matplotlib/*.py" = ["B905"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_configs = true

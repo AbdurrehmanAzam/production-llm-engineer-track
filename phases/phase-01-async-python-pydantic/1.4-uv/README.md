@@ -1,7 +1,7 @@
 # Phase 1.4 – uv Package Manager (✅ Completed)
 
 **Date completed:** 2026-05-20  
-**Roadmap alignment:** [AI_Roadmap_2026_Complete.docx](../../AI_Roadmap_2026_Complete.docx)
+**Roadmap alignment:** [roadmap v2, 1.4 uv package manager](../../../docs/roadmap-v2.md#14-uv-package-manager-1-day)
 
 ## 📌 Summary
 
@@ -30,7 +30,7 @@
 
 ## 🔗 Proof of completion
 
-- [Progress log entry for 2026-05-20](../../progress-log.md#2026-05-20)
+- [Progress log](../../../progress-log.md), entry for 2026-05-20
 - Daily commits using `uv` to manage the environment
 
 > ✅ **Phase 1.4 complete.** No `venv` or `pip` used – only `uv`.

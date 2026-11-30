@@ -1,7 +1,7 @@
 # Phase 1.5 – Git & GitHub (✅ Completed)
 
 **Date completed:** 2026-05-22  
-**Roadmap alignment:** [AI_Roadmap_2026_Complete.docx](../../AI_Roadmap_2026_Complete.docx)
+**Roadmap alignment:** [roadmap v2, 1.5 Git and GitHub](../../../docs/roadmap-v2.md#15-git-and-github-1-week)
 
 ## 📌 Summary
 
@@ -29,7 +29,7 @@ Mastered core Git workflow, branching, merging, remote sync, and GitHub collabor
 
 ## 🔗 Proof of completion
 
-- [Progress log entry for 2026-05-22](../../progress-log.md#2026-05-22)
+- [Progress log](../../../progress-log.md), entry for 2026-05-22
 - All Phase 1 commits visible on GitHub
 
 > ✅ **Phase 1.5 complete.** Git workflow is fully integrated into daily development.
