@@ -4,6 +4,14 @@ import argparse
 import re
 from collections import Counter
 from pathlib import Path
+from typing import TypedDict
+
+
+class Summary(TypedDict):
+    lines: int
+    words: int
+    characters: int
+    top_words: list[tuple[str, int]]
 
 
 def normalize_words(text: str) -> list[str]:
@@ -15,7 +23,7 @@ def top_words(word_counts: Counter[str], top_n: int) -> list[tuple[str, int]]:
     return sorted_words[:top_n]
 
 
-def summarize_text(text: str, top_n: int) -> dict[str, object]:
+def summarize_text(text: str, top_n: int) -> Summary:
     words = normalize_words(text)
     lines = text.splitlines()
     return {
