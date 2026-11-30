@@ -1,11 +1,15 @@
 import csv
+from pathlib import Path
+
 from matplotlib import pyplot as plt
+
+CSV_FILE = Path(__file__).resolve().parent / "data" / "company_sales_data.csv"
 
 plt.style.use("ggplot")
 months = []
 profit = []
 
-with open(r"C:\Users\Abdurrehman_Azam\Downloads\company_sales_data.csv") as csv_file:
+with open(CSV_FILE) as csv_file:
     csv_reader = csv.DictReader(csv_file)
     for row in csv_reader:
         months.append(int(row["month_number"]))

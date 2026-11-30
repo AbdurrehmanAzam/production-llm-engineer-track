@@ -1,5 +1,9 @@
+from pathlib import Path
+
 import numpy as np
 
-a = np.genfromtxt(r"D:\AI Engineering\Codes\Random number text.txt", delimiter=",")
+DATA_FILE = Path(__file__).resolve().parent / "data" / "random_numbers.txt"
+
+a = np.genfromtxt(DATA_FILE, delimiter=",")
 a = a.astype("int8")
 print(a)
