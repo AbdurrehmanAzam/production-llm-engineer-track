@@ -1,5 +1,5 @@
+
 from pydantic import BaseModel, EmailStr, computed_field
-from typing import List, Dict
 
 
 class Patient(BaseModel):
@@ -10,8 +10,8 @@ class Patient(BaseModel):
     weight: float  # kg
     height: float  # mtr
     married: bool
-    allergies: List[str]
-    contact_details: Dict[str, str]
+    allergies: list[str]
+    contact_details: dict[str, str]
 
     @computed_field
     @property

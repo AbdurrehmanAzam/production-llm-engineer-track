@@ -1,7 +1,7 @@
 import math
+import os
 import random
 import time
-import os
 
 number = list(range(1, 11))
 

@@ -1,5 +1,5 @@
-from pydantic import BaseModel, EmailStr, AnyUrl, Field, field_validator
-from typing import List, Dict, Optional, Annotated
+
+from pydantic import BaseModel, EmailStr, field_validator
 
 
 class Patient(BaseModel):
@@ -9,8 +9,8 @@ class Patient(BaseModel):
     age: int
     weight: float
     married: bool
-    allergies: List[str]
-    contact_details: Dict[str, str]
+    allergies: list[str]
+    contact_details: dict[str, str]
 
     @field_validator("email")
     @classmethod
