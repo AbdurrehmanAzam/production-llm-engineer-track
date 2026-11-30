@@ -94,7 +94,7 @@ Run everything in the **Ubuntu terminal of WSL2**, not PowerShell, and keep the 
 ```bash
 # One-time tools
 sudo apt update && sudo apt install -y git curl build-essential
-curl -LsSf https://astral.sh/uv/install.sh | sh      # then open a new terminal
+curl -LsSf https://astral.sh/uv/install.sh | sh      # uv's documented installer; follow its last lines or open a new terminal so `uv` is on PATH
 
 # Get the code
 mkdir -p ~/code && cd ~/code
