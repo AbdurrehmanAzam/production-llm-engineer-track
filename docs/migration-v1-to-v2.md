@@ -46,6 +46,8 @@ The folder numbers had drifted from the roadmap: the log entry of 24 Jun 2026 sa
 
 Do the first step before anything else: **push or back up your local work.** The version of the repository on GitHub that this change was built from has its last commit on 1 Jul 2026; anything you did on your laptop after that and have not pushed is not in it.
 
+Until the pull request is merged, the commands below name the branch `roadmap-v2-alignment`. After the merge that branch is gone: run `git pull` instead of `git switch roadmap-v2-alignment`, and write `origin/main` instead of `origin/roadmap-v2-alignment` in the merge command.
+
 1. In your WSL Ubuntu terminal, inside the repository, run `git status` and `git log --oneline origin/main..HEAD`.
 2. **No local commits and a clean `git status`:** switch to the new branch.
 
