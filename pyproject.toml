@@ -56,3 +56,8 @@ select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM", "C4", "PIE"]
 python_version = "3.12"
 strict = true
 warn_unused_configs = true
+
+[tool.uv.workspace]
+members = [
+    "phases/phase-01-async-python-pydantic/lab",
+]
