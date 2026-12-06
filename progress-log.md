@@ -2,21 +2,23 @@
 
 > "Build things. Ship things. Understand the math behind things."
 
-This log is the transparent audit trail for my transition into AI Engineering (36 months). It tracks active coding days, completed modules, and shipped deliverables across the 14-phase LLM Application Engineer track.
+This log is the transparent audit trail for my transition into AI Engineering (36 months). It tracks active coding days, completed modules, and shipped deliverables across the LLM Application Engineer track (18 phases in roadmap v2; the log began under the 14-phase v1 plan).
 
 **Track:** LLM Application Engineer (Track A)
 **Start Date:** 1 May 2026
 **Target End:** 2028/2029
 
+> **Roadmap v2 note (29 Nov 2026).** The folders now follow [roadmap v2](docs/roadmap-v2.md); old and new paths are in [docs/migration-v1-to-v2.md](docs/migration-v1-to-v2.md). The dated entries below already use the v2 section numbers (1.3 NumPy, 1.4 uv, 1.5 Git, 1.6 Pydantic V2, 1.7 AsyncIO); only the type-annotations entry, labelled 1.4, is different: v2 keeps it under `phases/phase-01-async-python-pydantic/extras/type-hints`. The status of every phase lives in [phases/README.md](phases/README.md).
+
 ---
 
 ## 🎯 Current Focus & Next Up
 
-- **Current Focus:** `Phase 1 – Section 1.4 Type Annotations & mypy` – 🔄 **In progress**. Watched first half of Corey Schafer's "Type Hints vs Type Checking vs Data Validation" tutorial. Installed mypy (`uv add mypy`). Will finish the second half tomorrow and run mypy on `async_rag_client.py`.
+- **Current Focus:** `Phase 1 – extras: Type Annotations & mypy` (labelled 1.4 before v2) – 🔄 **In progress**. Watched first half of Corey Schafer's "Type Hints vs Type Checking vs Data Validation" tutorial. Installed mypy (`uv add mypy`). Will finish the second half tomorrow and run mypy on `async_rag_client.py`.
 - **Next Up:** Complete the mypy video, run mypy on the async RAG client, fix any errors, then move to Phase 2 (DSA) or Phase 3C (Prompt Engineering).
 
-**Phase 01 is 🔄 in progress** (Pydantic V2 ✅ complete, AsyncIO ✅ complete, Type Annotations 🔄 half-done).
-**Phase 03 & 3B (MCP) are ✅ complete** (Linux, SSH, MCP server built).
+**Phase 01 is 🔄 in progress** (Pydantic V2 ✅ complete, AsyncIO ✅ complete, Type Annotations 🔄 half-done). *v2 note: the Phase 1 lab also asks for a `@field_validator`, an async file write and a green Actions badge; see the [Phase 1 README](phases/phase-01-async-python-pydantic/README.md).*
+**Phase 03 & 3B (MCP) are ✅ complete** (Linux, SSH, MCP server built). *v2 note: the repository holds no MCP server code yet, so [phases/README.md](phases/README.md) marks Phase 3 ❓ until it is committed.*
 **Phase 2 is ⏸ paused** – will resume daily NeetCode after Phase 1 is fully complete.
 
 ---
@@ -85,25 +87,15 @@ This log is the transparent audit trail for my transition into AI Engineering (3
 | **2026-06-26** | `Phase 01` | AsyncIO (Section 1.7) – Deliverable | ✅ **PHASE 1 DELIVERABLE COMPLETE**. Wrote `async_rag_client.py` – fetches 3 APIs concurrently with `httpx.AsyncClient()`, validates with Pydantic V2, logs wall-clock time, compares concurrent vs sequential. |
 | **2026-06-27** | `Break` | Low energy | Took a rest day. Resuming tomorrow. |
 | **2026-06-28** | `Phase 01` | Type Annotations & mypy (Section 1.4) – Video | Watched first half of Corey Schafer's "Type Hints vs Type Checking vs Data Validation" tutorial. Installed mypy (`uv add mypy`). Will finish second half tomorrow and run mypy on `async_rag_client.py`. |
+| **2026-06-29** | `Break` | Rest day | Took a break. Resuming tomorrow with second half of mypy video. |
+| **2026-06-30** | `Break` | Fever | Not feeling well. Taking a sick day. Resuming when better. |
+| **2026-07-01** | `Break` | No electricity | No light to study. Resuming when power is back. |
 
 ---
 
 ## 📋 Phase Quick-Reference
 
-* **Phase 01:** Foundations (Python, uv, AsyncIO, Pydantic, Git, Type Annotations) – 🔄 **In progress** (Type Annotations half-done)
-* **Phase 02:** Algorithms (NeetCode logs only) – ⏸ **Paused** (3 problems solved)
-* **Phase 03:** Dev & MCP (Linux, SSH, MCP server) – ✅ Complete
-* **Phase 03C:** Prompt Engineering (YAML templates, meta‑prompting) – ⏳ Not started
-* **Phase 04:** Math (cosine similarity NumPy script) – ⏳ Not started
-* **Phase 05:** Data Engineering (SQL, Pandas, HF Hub pipeline) – ⏳ Not started
-* **Phase 05B:** Parsing & Chunking (Ingestion module, Unstructured, splitters) – ⏳ Not started
-* **Phase 06:** Hybrid RAG (Qdrant, BM25, RRF, FlashRank, Redis cache) – ⏳ Not started
-* **Phase 07:** FastAPI & Evals (FastAPI, DeepEval, GitHub Actions, security) – ⏳ Not started
-* **Phase 08:** Karpathy & Serving (GPT from scratch, tokenizer, vLLM bench) – ⏳ Not started
-* **Phase 09:** LangGraph & Memory (LangGraph, Langfuse, 3 memory types) – ⏳ Not started
-* **Phase 10:** Capstone (Enterprise Answer Engine final project) – ⏳ Not started
-* **Phase 11:** Interview Prep (5 system design scripts - optional) – ⏳ Not started
-* **Phase 12:** Portfolio (Astro site deployment) – ⏳ Not started
+The status of every phase lives in one place: [phases/README.md](phases/README.md) (18 phases, with hours and gates). The root [README](README.md) shows the same table, and CI fails if the two disagree.
 
 ---
 
@@ -115,6 +107,3 @@ This log is the transparent audit trail for my transition into AI Engineering (3
 - [ ] Polish any project READMEs (screenshots, diagrams)
 - [ ] Post a LinkedIn update
 - [ ] Review ethical reflection log (15 min)
-| **2026-06-29** | `Break` | Rest day | Took a break. Resuming tomorrow with second half of mypy video. |
-| **2026-06-30** | `Break` | Fever | Not feeling well. Taking a sick day. Resuming when better. |
-| **2026-07-01** | `Break` | No electricity | No light to study. Resuming when power is back. |

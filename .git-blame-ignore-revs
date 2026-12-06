@@ -1,0 +1,6 @@
+# Formatting-only commits. GitHub's blame view skips the hashes listed here, and
+# `git blame --ignore-revs-file .git-blame-ignore-revs <file>` does the same locally.
+# A hash stays valid only while its commit keeps it: merge the pull request with
+# "Create a merge commit" (squash and rebase merges rewrite hashes).
+# style: apply ruff format to 15 Python files
+758a1dcb72c2a4f78a39101aa0935e5af594e7b7

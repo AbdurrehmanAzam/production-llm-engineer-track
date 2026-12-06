@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Lint, types, tests and docs
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+        with:
+          enable-cache: true
+
+      - name: Install Python (the version in .python-version)
+        run: uv python install
+
+      - name: Install the locked dependencies
+        run: uv sync --locked
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Check formatting
+        run: uv run ruff format --check .
+
+      - name: Check that every script compiles
+        run: uv run python -m compileall -q phases projects scripts
+
+      - name: Type check
+        run: uv run mypy projects/text-stats scripts
+
+      - name: Unit tests
+        run: |
+          uv run python -m unittest discover -s projects/text-stats -v
+          uv run python -m unittest discover -s scripts -v
+
+      - name: Check Markdown links and the status tables
+        run: uv run python scripts/check_docs.py
